@@ -9,8 +9,9 @@ FANDOMS : Dandy's World , Warriors , SpongeBob SquarePants , Evade , & Wings of 
 
 INTERESTS : Marine Biology , crafting & Astronomy !
 
-THIS IS STILL WIP
+THIS IS STILL WIP OK BYE GUP
 
-<img width="1384" height="773" alt="Screenshot_20261207_130013_Google" src="https://github.com/user-attachments/assets/c0a6f5ac-7025-4387-8ce3-43817370fea6" />
+<img width="1300" height="1000" alt="Screenshot_20261216_195052_Google" src="https://github.com/user-attachments/assets/7f619618-b763-4199-adfa-b2d9942c41a8" />
+
 
 
