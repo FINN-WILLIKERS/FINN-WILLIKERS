@@ -3,8 +3,6 @@ I LOVE RAGEBAIT AND FRUITBOWL! I don't support Qwel.
 
 DNI : Proshippers,groomers and anything like that , below 14 or above 20 y.o 
 
-IWC : Mentally unwell people (you guys can get better!) & freaky behavior (only to an extent or joke)
-
 FANDOMS : Dandy's World , Warriors , SpongeBob SquarePants , Evade , Die of Death , & Wings of Fire 
 
 INTERESTS : Marine Biology , crafting & Astronomy !
