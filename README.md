@@ -5,7 +5,7 @@ DNI : Proshippers,groomers and anything nasty like that stay away ewew , below 1
 
 IWC : Mentally unwell people (you guys can get better!) & freaky people 
 
-FANDOMS : Dandy's World , Warriors , SpongeBob SquarePants , Evade , & Wings of Fire 
+FANDOMS : Dandy's World , Warriors , SpongeBob SquarePants , Evade , Die of Death , & Wings of Fire 
 
 INTERESTS : Marine Biology , crafting & Astronomy !
 
