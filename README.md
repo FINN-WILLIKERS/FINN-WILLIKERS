@@ -3,7 +3,7 @@ I LOVE RAGEBAIT AND MARINEBERRY! I don't support Qwel.
 
 DNI : Proshippers,groomers and anything nasty like that stay away ewew
 
-IWC : Mentally unwell people (you guys can get better!) & freaky people (Only to an extent is ok)
+IWC : Mentally unwell people (you guys can get better!) & freaky people 
 
 FANDOMS : Dandy's World , Warriors , SpongeBob SquarePants , Evade , & Wings of Fire 
 
