@@ -11,3 +11,6 @@ INTERESTS : Marine Biology , crafting & Astronomy !
 
 THIS IS STILL WIP
 
+<img width="1384" height="773" alt="Screenshot_20261207_130013_Google" src="https://github.com/user-attachments/assets/c0a6f5ac-7025-4387-8ce3-43817370fea6" />
+
+
