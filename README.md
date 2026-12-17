@@ -11,7 +11,6 @@ INTERESTS : Marine Biology , crafting & Astronomy !
 
 THIS IS STILL WIP OK BYE GLUB GLUB
 
-<img width="1300" height="1000" alt="Screenshot_20261216_195052_Google" src="https://github.com/user-attachments/assets/7f619618-b763-4199-adfa-b2d9942c41a8" />
 
 
 
